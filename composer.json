@@ -56,7 +56,7 @@
             "Tests\\": "tests/"
         },
         "files":[
-            "app/Http/Helpers.php"
+            "app/Http/Helper.php"
         ]
     },
     "minimum-stability": "dev",
